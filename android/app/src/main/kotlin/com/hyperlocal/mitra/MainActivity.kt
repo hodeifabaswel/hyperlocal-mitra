@@ -1,4 +1,4 @@
-package com.hyperlocal.hyperlocal_mitra
+package com.hyperlocal.mitra
 
 import io.flutter.embedding.android.FlutterActivity
 
